@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية - Privacy Policy | الجوكر - حاسبة الألعاب</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-soft: #263349;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --border: rgba(148, 163, 184, 0.2);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: linear-gradient(180deg, #0b1120 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 24px 16px 48px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .header-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+    }
+
+    .app-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 1.65rem;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 14px;
+    }
+
+    .package-id {
+      display: inline-block;
+      background: var(--surface-soft);
+      color: var(--accent);
+      border: 1px solid var(--border);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85rem;
+      direction: ltr;
+    }
+
+    .lang-bar {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .lang-btn {
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: background 0.2s, border-color 0.2s, color 0.2s;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #082f49;
+      border-color: var(--accent);
+    }
+
+    .policy-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .policy-section.hidden {
+      display: none;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+    }
+
+    h3 {
+      font-size: 1.08rem;
+      margin: 20px 0 8px;
+      color: #e2e8f0;
+    }
+
+    p {
+      color: #cbd5e1;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-inline-start: 22px;
+      margin-bottom: 12px;
+      color: #cbd5e1;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .meta-box {
+      background: var(--surface-soft);
+      border-inline-start: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin-bottom: 18px;
+      font-size: 0.92rem;
+      color: #e2e8f0;
+    }
+
+    .contact-link {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 24px;
+    }
+
+    @media (max-width: 600px) {
+      .header-card,
+      .policy-section {
+        padding: 20px 16px;
+      }
+
+      h1 {
+        font-size: 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header-card">
+      <div class="app-badge" aria-hidden="true">🃏</div>
+      <h1>سياسة الخصوصية | Privacy Policy</h1>
+      <p class="subtitle">تطبيق الجوكر - حاسبة الألعاب | Al-Joker - Card Game Calculator</p>
+      <span class="package-id">com.cardgame.card_game_tracker_flutter</span>
+
+      <div class="lang-bar" role="group" aria-label="Language switcher">
+        <button class="lang-btn active" onclick="setLanguage('both', this)">الكل / Both</button>
+        <button class="lang-btn" onclick="setLanguage('ar', this)">العربية</button>
+        <button class="lang-btn" onclick="setLanguage('en', this)">English</button>
+      </div>
+    </header>
+
+    <!-- القسم العربي -->
+    <section id="section-ar" class="policy-section" lang="ar" dir="rtl">
+      <h2 class="section-title">سياسة الخصوصية (العربية)</h2>
+      <div class="meta-box">
+        <strong>تاريخ السريان / آخر تحديث:</strong> 11 ديسمبر 2026
+      </div>
+
+      <h3>1. مقدمة</h3>
+      <p>
+        توضح سياسة الخصوصية هذه كيفية تعامل تطبيق <strong>«الجوكر - حاسبة الألعاب»</strong>
+        (المُعرّف: <span dir="ltr">com.cardgame.card_game_tracker_flutter</span>)
+        مع المعلومات عند استخدامك للتطبيق على نظام Android. نحن نحترم خصوصيتك ونلتزم بحماية بياناتك.
+      </p>
+
+      <h3>2. البيانات التي يجمعها التطبيق</h3>
+      <p>
+        يُستخدم التطبيق لحساب وتسجيل نتائج ألعاب الورق والألعاب الجماعية. بحسب طبيعة عمل التطبيق:
+      </p>
+      <ul>
+        <li><strong>البيانات المحلية:</strong> أسماء اللاعبين، والنتائج، وسجل الجولات يتم حفظها محلياً على جهازك فقط، ولا يتم إرسالها إلى خوادمنا الخاصة.</li>
+        <li><strong>البيانات الشخصية:</strong> لا يطلب التطبيق إنشاء حساب أو إدخال بيانات شخصية حساسة مثل الاسم الحقيقي أو الموقع الجغرافي أو جهات الاتصال.</li>
+      </ul>
+
+      <h3>3. خدمات الأطراف الثالثة</h3>
+      <p>
+        قد يستخدم التطبيق خدمات موثوقة من أطراف ثالثة (مثل <strong>خدمات Google Play</strong>) لتشغيل التطبيق، وتوزيع التحديثات، أو جمع تقارير الأعطال التقنية بشكل مجهول الهوية. تخضع هذه الخدمات لسياسات الخصوصية الخاصة بشركة Google.
+      </p>
+
+      <h3>4. استخدام البيانات ومشاركتها</h3>
+      <p>
+        نحن لا نبيع ولا نؤجر ولا نشارك أي بيانات خاصة بالمستخدمين مع أي أطراف خارجية لأغراض تسويقية. تقتصر أي بيانات تقنية تُجمع عبر المنصة على تحسين استقرار التطبيق وإصلاح الأخطاء.
+      </p>
+
+      <h3>5. خصوصية الأطفال</h3>
+      <p>
+        لا يستهدف التطبيق الأطفال دون سن 13 عاماً، ولا يجمع عن قصد أي معلومات شخصية من الأطفال. إذا كنت ولي أمر وتعتقد أن طفلك قد قدّم معلومات شخصية، يرجى التواصل معنا لحذفها فوراً.
+      </p>
+
+      <h3>6. الأمان وحذف البيانات</h3>
+      <p>
+        نظراً لأن بيانات الألعاب تُخزن محلياً على جهازك، يمكنك حذف جميع البيانات المحفوظة في أي وقت عبر مسح بيانات التطبيق من إعدادات الجهاز أو إلغاء تثبيت التطبيق.
+      </p>
+
+      <h3>7. التعديلات على سياسة الخصوصية</h3>
+      <p>
+        قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سيتم نشر أي تحديثات على هذه الصفحة مع تحديث تاريخ «آخر تحديث» في الأعلى.
+      </p>
+
+      <h3>8. تواصل معنا</h3>
+      <p>
+        إذا كانت لديك أي أسئلة حول سياسة الخصوصية، يمكنك التواصل معنا عبر البريد الإلكتروني:
+        <br />
+        <a class="contact-link" href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+      </p>
+    </section>
+
+    <!-- English Section -->
+    <section id="section-en" class="policy-section" lang="en" dir="ltr">
+      <h2 class="section-title">Privacy Policy (English)</h2>
+      <div class="meta-box">
+        <strong>Effective Date / Last Updated:</strong> December 11, 2026
+      </div>
+
+      <h3>1. Introduction</h3>
+      <p>
+        This Privacy Policy explains how <strong>Al-Joker - Card Game Calculator</strong>
+        (<code>com.cardgame.card_game_tracker_flutter</code>) handles information when you use our Android application.
+        We respect your privacy and are committed to protecting it.
+      </p>
+
+      <h3>2. Information We Collect</h3>
+      <p>
+        The app is designed to track and calculate scores for card and board games. Depending on how you use the app:
+      </p>
+      <ul>
+        <li><strong>Local App Data:</strong> Player names, match scores, and round history are stored locally on your device only and are not transmitted to any private server.</li>
+        <li><strong>Personal Information:</strong> The app does not require account registration and does not collect sensitive personal data such as your real name, precise location, or contacts.</li>
+      </ul>
+
+      <h3>3. Third-Party Services</h3>
+      <p>
+        The app may rely on trusted third-party platform services (such as <strong>Google Play Services</strong>) to deliver updates, ensure compatibility, and collect anonymous crash diagnostics. These services are governed by Google's Privacy Policy.
+      </p>
+
+      <h3>4. How Information Is Used and Shared</h3>
+      <p>
+        We do not sell, rent, or trade user data with third parties. Any anonymous technical diagnostics provided through the platform are used solely to improve app stability and fix bugs.
+      </p>
+
+      <h3>5. Children's Privacy</h3>
+      <p>
+        This application is not directed toward children under the age of 13, and we do not knowingly collect personally identifiable information from children. If you believe a child has provided personal data, please contact us so we can remove it.
+      </p>
+
+      <h3>6. Security and Data Deletion</h3>
+      <p>
+        Because game data is stored locally on your device, you can delete all saved app data at any time by clearing the app's storage in your device settings or uninstalling the application.
+      </p>
+
+      <h3>7. Changes to This Privacy Policy</h3>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.
+      </p>
+
+      <h3>8. Contact Us</h3>
+      <p>
+        If you have any questions or suggestions about this Privacy Policy, please contact us at:
+        <br />
+        <a class="contact-link" href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 الجوكر - حاسبة الألعاب (Al-Joker - Card Game Calculator)
+    </footer>
+  </div>
+
+  <script>
+    function setLanguage(mode, btn) {
+      const arSection = document.getElementById("section-ar");
+      const enSection = document.getElementById("section-en");
+      const buttons = document.querySelectorAll(".lang-btn");
+
+      buttons.forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+
+      if (mode === "ar") {
+        arSection.classList.remove("hidden");
+        enSection.classList.add("hidden");
+      } else if (mode === "en") {
+        arSection.classList.add("hidden");
+        enSection.classList.remove("hidden");
+      } else {
+        arSection.classList.remove("hidden");
+        enSection.classList.remove("hidden");
+      }
+    }
+  </script>
+</body>
+</html>
